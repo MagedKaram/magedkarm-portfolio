@@ -1,6 +1,6 @@
 export const PERSONAL_INFO = {
     name: 'Maged Karam',
-    title: 'Frontend Developer',
+    title: 'Shopify Developer',
     email: 'maged.karm341@gmail.com',
     phone: '+20 102 332 6386',
     location: 'Cairo, Egypt',

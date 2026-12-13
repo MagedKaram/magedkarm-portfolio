@@ -74,17 +74,17 @@ const AboutMe = () => {
                     <div className="md:col-span-7">
                         <div className="text-lg text-muted-foreground max-w-[450px]">
                             <p className="slide-up-and-fade">
-                                Frontend Developer from {PERSONAL_INFO.location}{' '}
-                                with hands-on experience building
-                                production-grade React and Next.js applications
-                                for real clients.
+                                Shopify Developer from {PERSONAL_INFO.location},
+                                in-house at NUT Botanicals and the sole
+                                developer of its custom Shopify app suite.
                             </p>
                             <p className="mt-3 slide-up-and-fade">
-                                I specialize in modern TypeScript stacks,
-                                responsive RTL/bilingual UIs, and clean
-                                component architecture. Fluent in Arabic and
-                                English — a natural fit for MENA-focused product
-                                teams.
+                                I build Shopify apps, storefronts and
+                                back-office tools in TypeScript, React and
+                                Next.js, and work remotely with Dutch clients
+                                on Shopify themes, CRMs and AI automation.
+                                Fluent in Arabic and English, with RTL as a
+                                first-class requirement.
                             </p>
                         </div>
                     </div>

@@ -26,7 +26,7 @@ export const PROJECTS: IProject[] = [
       </ul>
     `,
     role: `
-      Full-Stack (Frontend Focus) — Personal Project <br/>
+      Full-Stack (Frontend Focus) — Freelance Client Project <br/>
       <ul>
         <li>✅ Built the complete frontend from scratch using Next.js 16 App Router and TypeScript</li>
         <li>🗄️ Designed Supabase schema with PostgreSQL, RLS policies, and Realtime APIs</li>
@@ -119,7 +119,7 @@ export const PROJECTS: IProject[] = [
   {
     title: "MOOD Hair Care",
     slug: "mood-hair-care",
-    liveUrl: "https://mood-hair-care.myshopify.com/",
+    liveUrl: "https://moodmee.nl/",
     year: 2026,
     description: `
       A premium Dutch professional hair care e-commerce platform featuring salon-quality products. MOOD combines science, nature, and passion to deliver hair care solutions for all hair types. <br/><br/>
@@ -136,7 +136,7 @@ export const PROJECTS: IProject[] = [
 
       Technical Highlights:
       <ul>
-        <li>Built entirely on Shopify platform with custom Liquid code</li>
+        <li>Shopify theme customised with custom Liquid sections and blocks</li>
         <li>Metaobject implementation for product metadata and collection attributes</li>
         <li>Optimized product imagery and descriptions for conversions</li>
         <li>Integrated third-party apps for reviews aggregation (Trustpilot) and social feeds</li>
@@ -144,19 +144,19 @@ export const PROJECTS: IProject[] = [
       </ul>
     `,
     role: `
-      Full-Stack Developer (Shopify Specialist) — Client Project <br/>
+      Shopify Developer — Freelance Client Project <br/>
       <ul>
-        <li>✅ Developed custom Liquid templates and theme modifications from scratch</li>
-        <li>📊 Designed and implemented Metaobjects for product attributes, testimonials, and collection metadata</li>
-        <li>🖼️ Curated and optimized product imagery, banner assets, and collection hero images</li>
-        <li>📝 Structured and populated product data with detailed descriptions, pricing, and category taxonomy</li>
-        <li>🔗 Configured third-party integrations (Trustpilot, Instagram feeds, payment gateways)</li>
-        <li>🚀 Project currently under active development with ongoing feature enhancements</li>
+        <li>✅ Customised the store’s Shopify theme with 38 custom theme files: hair quiz, GSAP hair guide, routine builder, salon map and a B2B salon portal</li>
+        <li>🧩 Merged two themes into one 506-file theme</li>
+        <li>🧪 Playwright QA: 40/40 visual checks across 20 hair journeys on desktop and mobile, with cart adds verified against Shopify’s real responses</li>
+        <li>🌍 Uploaded and translated 350+ products (Dutch to English) with SEO metadata</li>
+        <li>📊 Built Metaobjects for product attributes, testimonials and collection metadata</li>
       </ul>
     `,
     techStack: [
       "Shopify",
       "Liquid",
+      "Playwright",
       "HTML/CSS",
       "JavaScript",
       "Metaobjects",

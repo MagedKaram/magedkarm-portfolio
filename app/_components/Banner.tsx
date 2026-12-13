@@ -41,7 +41,7 @@ const Banner = () => {
             >
                 <div className="max-md:grow max-md:flex flex-col justify-center items-start max-w-[544px]">
                     <h1 className="banner-title slide-up-and-fade leading-[.95] text-6xl sm:text-[80px] font-anton">
-                        <span className="text-primary">FRONTEND</span>
+                        <span className="text-primary">SHOPIFY</span>
                         <br /> <span className="ml-4">DEVELOPER</span>
                     </h1>
                     <p className="banner-description slide-up-and-fade mt-6 text-lg text-muted-foreground">
@@ -49,10 +49,10 @@ const Banner = () => {
                         <span className="font-medium text-foreground">
                             {PERSONAL_INFO.name}
                         </span>
-                        . A Frontend Developer building production-grade React
-                        and Next.js applications. Specializing in TypeScript,
-                        responsive RTL/bilingual UIs, and clean component
-                        architecture.
+                        . A Shopify Developer building custom Shopify apps,
+                        Functions and storefronts, plus full-stack React and
+                        Next.js products, with Arabic/English RTL as a
+                        first-class requirement.
                     </p>
                     <Button
                         as="link"
@@ -69,24 +69,24 @@ const Banner = () => {
                 <div className="md:absolute bottom-[10%] right-[4%] flex md:flex-col gap-4 md:gap-8 text-center md:text-right">
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            2+
+                            6
                         </h5>
                         <p className="text-muted-foreground">
-                            Years of Experience
+                            Shopify Apps Built
                         </p>
                     </div>
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            3+
+                            4
                         </h5>
-                        <p className="text-muted-foreground">Clients Served</p>
+                        <p className="text-muted-foreground">Shopify Functions</p>
                     </div>
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            5+
+                            900+
                         </h5>
                         <p className="text-muted-foreground">
-                            Projects Shipped
+                            Test Cases Written
                         </p>
                     </div>
                 </div>

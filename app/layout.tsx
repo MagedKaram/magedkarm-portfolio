@@ -23,9 +23,9 @@ const robotoFlex = Roboto_Flex({
 });
 
 export const metadata: Metadata = {
-  title: "Maged Karam — Frontend Developer",
+  title: "Maged Karam — Shopify Developer",
   description:
-    "Frontend Developer specializing in React, Next.js, and TypeScript. Building production-grade web applications.",
+    "Shopify Developer building custom Shopify apps, Functions and storefronts, plus full-stack React and Next.js products. Arabic/English RTL.",
 };
 
 export default function RootLayout({

@@ -1,6 +1,12 @@
 import { ISkillItem } from '@/types';
 
 export const MY_STACK: Record<string, ISkillItem[]> = {
+    shopify: [
+        { name: 'Shopify Apps', icon: '/logo/shopify.svg' },
+        { name: 'Shopify Functions', icon: '/logo/functions.svg' },
+        { name: 'Liquid', icon: '/logo/liquid.svg' },
+        { name: 'GraphQL', icon: '/logo/graphql.svg' },
+    ],
     languages: [
         { name: 'TypeScript', icon: '/logo/ts.png' },
         { name: 'JavaScript', icon: '/logo/js.png' },
@@ -17,16 +23,20 @@ export const MY_STACK: Record<string, ISkillItem[]> = {
         { name: 'Framer Motion', icon: '/logo/framer-motion.png' },
         { name: 'Axios', icon: '/logo/axios.svg' },
     ],
+    backend: [
+        { name: 'Node.js', icon: '/logo/node.png' },
+        { name: 'PostgreSQL', icon: '/logo/postgreSQL.png' },
+        { name: 'Prisma', icon: '/logo/prisma.png' },
+        { name: 'Supabase', icon: '/logo/supabase.svg' },
+        { name: 'Docker', icon: '/logo/docker.svg' },
+        { name: 'n8n', icon: '/logo/n8n.svg' },
+    ],
     tools: [
         { name: 'Git', icon: '/logo/git.png' },
         { name: 'GitHub', icon: '/logo/github.png' },
+        { name: 'Playwright', icon: '/logo/playwright.svg' },
         { name: 'Vite', icon: '/logo/vite.svg' },
         { name: 'Figma', icon: '/logo/figma.svg' },
         { name: 'ESLint', icon: '/logo/eslint.svg' },
-    ],
-    backend: [
-        { name: 'Supabase', icon: '/logo/supabase.svg' },
-        { name: 'PostgreSQL', icon: '/logo/postgreSQL.png' },
-        { name: 'Node.js', icon: '/logo/node.png' },
     ],
 };
