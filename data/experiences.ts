@@ -17,7 +17,7 @@ export const MY_EXPERIENCE: IExperience[] = [
     {
         title: 'Freelance Developer',
         company: 'Self-employed · Remote',
-        duration: 'Aug 2025 – Present',
+        duration: 'Jul 2025 – Present',
         description: [
             'Shopify, full-stack and frontend work for clients in the Netherlands and Egypt, owning each project from briefing to deployment',
             'MOOD Hair Care (moodmee.nl): customised the Shopify theme with 38 custom theme files (hair quiz, routine builder, salon map, B2B salon portal), verified with Playwright visual QA (40/40 checks)',
